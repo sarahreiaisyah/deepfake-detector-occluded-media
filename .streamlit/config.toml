@@ -1,0 +1,17 @@
+[server]
+# Batas ukuran upload (MB) - cukup untuk video pendek
+maxUploadSize = 200
+# Dimatikan supaya upload file tidak gagal (error 403) saat diakses lewat link Cloudflare Tunnel
+enableXsrfProtection = false
+enableCORS = false
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#C0392B"
+
+[client]
+# Sembunyikan tombol "Deploy" & menu pengembang dari pengunjung demo
+toolbarMode = "minimal"
