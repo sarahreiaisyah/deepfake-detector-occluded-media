@@ -1,0 +1,12 @@
+# Paket untuk server Streamlit Community Cloud (Linux, tanpa GPU).
+# PyTorch versi CPU (~200 MB) supaya instalasi cepat dan hemat ruang.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+streamlit>=1.40
+timm
+huggingface_hub
+pillow
+numpy
+pandas
+mediapipe>=0.10.14,<0.11   # seri yang sama dengan tahap crop wajah dataset
